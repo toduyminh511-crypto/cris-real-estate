@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17251f">
+<meta name="description" content="Apartments, houses and villas for rent in Da Nang, Vietnam. Contact Cris for property recommendations and viewings.">
+<title>Cris Real Estate | Da Nang, Vietnam</title>
+<style>
+:root{--ink:#17251f;--muted:#68746d;--cream:#f5f3ed;--paper:#fffefa;--gold:#b99a62;--line:#e8e5dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{padding:25px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Georgia,serif;font-size:20px;letter-spacing:.13em}.brand small{display:block;font:10px/1.8 Arial,sans-serif;letter-spacing:.24em;color:var(--muted)}
+nav{display:flex;gap:27px;font-size:13px;color:#4d5a52}nav a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:55px;align-items:center;padding:52px 0 76px}
+.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:clamp(46px,6vw,76px)/1.03 Georgia,serif;font-weight:400;letter-spacing:-.035em;margin:20px 0}
+.lead{font-size:16px;line-height:1.85;color:var(--muted);max-width:490px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:3px;font-size:13px;font-weight:650;transition:.2s}
+.btn-dark{background:var(--ink);color:white}.btn-dark:hover{background:#30463a;transform:translateY(-2px)}
+.btn-light{border:1px solid #cfcbbf;background:transparent}.btn-light:hover{border-color:var(--gold);color:#927444}
+.hero-art{min-height:475px;position:relative;background:linear-gradient(145deg,#d8d8ca,#9fae9e);overflow:hidden;border-radius:3px}
+.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(15,30,22,.32)),radial-gradient(ellipse at 75% 20%,rgba(255,255,255,.55),transparent 35%)}
+.arch{position:absolute;bottom:-12%;left:14%;width:72%;height:84%;background:#eee9dc;border-radius:48% 48% 0 0/35% 35% 0 0;box-shadow:inset 20px 0 35px #d4cdbd,15px 0 0 rgba(63,81,66,.15)}
+.arch:before{content:"";position:absolute;left:14%;right:14%;top:18%;bottom:0;background:linear-gradient(90deg,#536c5b,#879987 48%,#465d50);border-radius:48% 48% 0 0/28% 28% 0 0}
+.arch:after{content:"";position:absolute;left:48%;top:24%;height:76%;width:2px;background:rgba(239,235,220,.75);box-shadow:-85px 0 rgba(239,235,220,.5),85px 0 rgba(239,235,220,.5)}
+.sun{position:absolute;right:13%;top:12%;width:95px;height:95px;border-radius:50%;background:#f4e6c8;opacity:.85}
+.art-caption{position:absolute;bottom:25px;left:27px;color:white;font:italic 18px Georgia,serif;letter-spacing:.03em}
+.section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section h2{font:clamp(34px,4vw,48px) Georgia,serif;font-weight:400;margin:13px 0}.section-head p{color:var(--muted);line-height:1.7;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{background:var(--paper);padding:29px 27px;border:1px solid var(--line);min-height:185px}
+.service .num{font:italic 16px Georgia,serif;color:var(--gold)}.service h3{font:25px Georgia,serif;font-weight:400;margin:20px 0 9px}.service p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.about{background:#e9e9df}.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center}
+.portrait{width:min(100%,300px);aspect-ratio:4/5;background:linear-gradient(145deg,#c9cfc2,#879787);display:flex;align-items:center;justify-content:center;margin:auto;color:#fff;font:56px Georgia,serif;letter-spacing:.08em;position:relative}
+.portrait:after{content:"DA NANG";position:absolute;bottom:20px;font:10px Arial;letter-spacing:.35em}
+.about-copy h2{font:clamp(35px,4vw,48px) Georgia,serif;font-weight:400;margin:14px 0}.about-copy p{font-size:14px;line-height:1.9;color:#59645c}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.point{font-size:13px}.point:before{content:"✦";color:var(--gold);margin-right:9px}
+.contact{background:var(--ink);color:#fff;padding:75px 0}.contact .section-head p{color:#c0c9c1}.contact .eyebrow{color:#d2b77f}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}
+.contact-card{border:1px solid rgba(255,255,255,.18);padding:24px 20px;text-align:center;transition:.2s}.contact-card:hover{background:rgba(255,255,255,.07);transform:translateY(-3px)}
+.contact-card .symbol{font-size:23px;margin-bottom:12px}.contact-card strong{display:block;font:23px Georgia,serif;font-weight:400}.contact-card span{display:block;font-size:12px;color:#c0c9c1;margin-top:8px}
+.phone{margin-top:25px;text-align:center;font-size:14px;color:#d6dcd6}.phone a{color:#fff;border-bottom:1px solid var(--gold);padding-bottom:3px}
+footer{padding:24px 0;background:#111d17;color:#aeb8af;font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.wrap{width:min(100% - 30px,560px)}header{padding:20px 0}nav{display:none}.hero{grid-template-columns:1fr;gap:30px;padding:38px 0 55px}.hero-art{min-height:340px;order:-1}.services{grid-template-columns:1fr}.service{min-height:auto}.about-grid{grid-template-columns:1fr;gap:35px}.portrait{width:220px}.contact-grid{grid-template-columns:1fr}.section{padding:55px 0}.foot{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#">CRIS REAL ESTATE<small>DA NANG · VIETNAM</small></a>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div>
+    <div class="eyebrow">Your property partner in Da Nang</div>
+    <h1>Find a place<br>to call <i>home.</i></h1>
+    <p class="lead">Discover apartments, houses and villas for rent in Da Nang, Vietnam. I’ll help you find a home that fits your lifestyle, budget and plans.</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="#contact">Get in touch <span>↗</span></a>
+      <a class="btn btn-light" href="#services">Explore services</a>
+    </div>
+  </div>
+  <div class="hero-art" role="img" aria-label="Minimal architectural illustration of a modern home">
+    <div class="sun"></div><div class="arch"></div><div class="art-caption">A better way to find your home.</div>
+  </div>
+</section>
+<section class="section wrap" id="services">
+  <div class="section-head"><div class="eyebrow">What I can help you find</div><h2>Spaces for every lifestyle</h2><p>From a city apartment to a spacious family home or a private villa, find the right place to settle in Da Nang.</p></div>
+  <div class="services">
+    <article class="service"><div class="num">01 / STAY</div><h3>Apartments</h3><p>Studios and furnished apartments for comfortable city living, short or long term.</p></article>
+    <article class="service"><div class="num">02 / LIVE</div><h3>Houses</h3><p>Practical and welcoming homes for individuals, couples and families.</p></article>
+    <article class="service"><div class="num">03 / ESCAPE</div><h3>Villas</h3><p>Private spaces with room to relax, entertain and enjoy the Da Nang lifestyle.</p></article>
+  </div>
+</section>
+<section class="section about" id="about">
+ <div class="wrap about-grid">
+  <div class="portrait" aria-label="Cris initials portrait placeholder">CRIS</div>
+  <div class="about-copy"><div class="eyebrow">A local connection</div><h2>Make your move<br><i>with confidence.</i></h2>
+   <p>Hello, I’m Cris. I help people find rental homes in Da Nang, from well-located apartments to family houses and villas. Tell me what you’re looking for, your budget and move-in date, and I’ll help narrow down suitable options.</p>
+   <p>My goal is to make your home search simpler, clearer and more enjoyable.</p>
+   <div class="points"><div class="point">Local rental options</div><div class="point">Personal assistance</div><div class="point">Viewing arrangements</div><div class="point">Apartments, houses & villas</div></div>
+  </div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Let’s find your next home</div><h2>Tell me what you need.</h2><p>Send your requirements and I’ll help you explore available rental options in Da Nang.</p></div>
+  <div class="contact-grid">
+   <a class="contact-card" href="https://zalo.me/g/z2avl8ivxt71wrsucfok" target="_blank" rel="noopener"><div class="symbol">◉</div><strong>Zalo</strong><span>Join the Zalo community ↗</span></a>
+   <a class="contact-card" href="https://chat.whatsapp.com/JQQLPyxW2NfCpjlu5vzOrA" target="_blank" rel="noopener"><div class="symbol">◉</div><strong>WhatsApp</strong><span>Join the WhatsApp group ↗</span></a>
+   <a class="contact-card" href="https://t.me/danangrental43" target="_blank" rel="noopener"><div class="symbol">➤</div><strong>Telegram</strong><span>Join Da Nang Rental ↗</span></a>
+  </div>
+  <div class="phone">Call or message: <a href="tel:+84329921914">+84 329 921 914</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> CRIS REAL ESTATE</span><span>APARTMENTS · HOUSES · VILLAS · DA NANG</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
